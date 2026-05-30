@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的web之路</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: system-ui, -apple-system, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 1.5rem;
+            background: #f5f7fa;
+            line-height: 1.6;
+        }
+        h1 {
+            color: #1e3c72;
+            margin-bottom: 1.5rem;
+            font-size: 1.8rem;
+        }
+        .card {
+            background: white;
+            border-radius: 24px;
+            padding: 1.5rem;
+            margin-bottom: 1rem;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+        }
+        .card h3 {
+            color: #1e3c72;
+            margin-bottom: 0.8rem;
+        }
+        button {
+            background: #1e3c72;
+            color: white;
+            border: none;
+            padding: 0.6rem 1.2rem;
+            border-radius: 40px;
+            cursor: pointer;
+            margin-top: 1rem;
+            font-size: 1rem;
+        }
+        button:hover {
+            background: #0f2b4f;
+        }
+        ul {
+            padding-left: 1.5rem;
+        }
+    </style>
+</head>
+<body>
+    <h1>🌱 我的第一个正式网页</h1>
+    <div class="card">
+        <p>我是软件工程专业 2024 级学生，正在学习 HTML/CSS/JS。</p >
+        <button id="motivateBtn">✊ 给我加油</button>
+    </div>
+    <div class="card">
+        <h3>🎯 本学期小目标</h3>
+        <ul>
+            <li>✅ 完成第一个静态网页</li>
+            <li>⏳ 学透 JavaScript 基础</li>
+            <li>⭐ 用 GitHub 管理代码</li>
+        </ul>
+    </div>
+    <script>
+        document.getElementById('motivateBtn').addEventListener('click', function() {
+            alert('你已经迈出了最重要的一步！继续写下去吧🚀');
+        });
+    </script>
+</body>
+</html>
